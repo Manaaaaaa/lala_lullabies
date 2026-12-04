@@ -131,10 +131,9 @@ Aside from `provinces.js`, and most of `uiText.js` (the Khmer labels were writte
 | Image/audio replacement in edit form | Cline (DeepSeek-V4-Flash) | File inputs in EntryEditor, upload helper, RPC params | Indentation fixes, Khmer label corrections |
 | Admin return comment box | Cline (DeepSeek-V4-Flash) | Comment textarea in AdminReviewRow, display in ContributionRow | Indentation fix |
 | Project structure & database planning | ChatGPT (free web) | Suggested table schema, status flow, RPC design | Adjusted to match actual Supabase setup |
-| UI layout & styling ideas | Gemini (free web) | Provided layout inspiration for dark-theme cards, audio player, mobile nav | Adapted to inline styles pattern |
-| Code implementation & debugging | Claude (free web) | Helped debug specific component issues and suggest code patterns | Incorporated into Cline-generated code |
-| README | Cline (DeepSeek-V4-Flash) | First draft of all eight sections | Reviewed and corrected by the student |
-
+| UI layout & styling ideas | Gemini (free web, Gemini 3.5 Flash-Lite) | Provided layout inspiration for dark-theme cards, audio player, mobile nav | Adapted to inline styles pattern |
+| Code implementation & debugging | Claude (free web, Claude sonet5.5) | Helped debug specific component issues and suggest code patterns | Incorporated into Cline-generated code |
+|Database configuration| Chatgpt (free web, GPT-6 Luna) | Helped config database policy, storage inside supabase|
 Every line of AI-written code was run in the dev server and tested against both a contributor account and a logged-out browser before being committed. Khmer text was verified by the student.
 
 ## 6. Sources and credits
